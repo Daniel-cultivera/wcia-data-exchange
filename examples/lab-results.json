@@ -1,0 +1,204 @@
+{
+  "labResultId": "LAB-2024-001",
+  "sampleId": "SAMPLE-456",
+  "testingLab": {
+    "name": "Cannabis Testing Labs Inc",
+    "license": "LAB-LICENSE-123",
+    "address": "123 Test St, Lab City, LC 12345",
+    "phone": "+1-555-0123",
+    "accreditation": "ISO-17025"
+  },
+  "testDate": "2024-01-01T14:30:00.000Z",
+  "completionDate": "2024-01-02T16:00:00.000Z",
+  "sampleInfo": {
+    "productName": "Blue Dream Flower",
+    "strain": "Blue Dream",
+    "batch": "BD-2024-001",
+    "sampleSize": 3.5,
+    "sampleType": "flower",
+    "sampleSource": "LICENSE-123",
+    "harvestDate": "2023-12-15",
+    "receivedDate": "2024-01-01T09:00:00.000Z"
+  },
+  "results": {
+    "potency": {
+      "status": "pass",
+      "method": "HPLC",
+      "thc": 18.5,
+      "thca": 20.8,
+      "cbd": 0.8,
+      "cbda": 0.9,
+      "cbn": 0.2,
+      "cbc": 0.1,
+      "cbg": 0.3,
+      "totalCannabinoids": 41.6,
+      "moistureContent": 8.2,
+      "units": "percent"
+    },
+    "pesticides": {
+      "status": "pass",
+      "method": "LC-MS/MS",
+      "tested": [
+        "abamectin",
+        "acephate", 
+        "acequinocyl",
+        "acetamiprid",
+        "aldicarb",
+        "azoxystrobin",
+        "bifenthrin",
+        "carbaryl",
+        "carbofuran",
+        "chlordane",
+        "chlorfenapyr",
+        "chlorpyrifos",
+        "coumaphos",
+        "cypermethrin",
+        "daminozide",
+        "ddvp",
+        "dimethoate",
+        "ethoprophos",
+        "etofenprox",
+        "fenoxycarb",
+        "fipronil",
+        "flonicamid",
+        "fludioxonil",
+        "hexythiazox",
+        "imazalil",
+        "imidacloprid",
+        "malathion",
+        "metalaxyl",
+        "methomyl",
+        "myclobutanil",
+        "naled",
+        "oxamyl",
+        "paclobutrazol",
+        "permethrins",
+        "phosmet",
+        "piperonyl butoxide",
+        "prallethrin",
+        "propiconazole",
+        "pyridaben",
+        "spinosad",
+        "spiromesifen",
+        "spirotetramat",
+        "tebuconazole",
+        "thiacloprid",
+        "thiamethoxam",
+        "trifloxystrobin"
+      ],
+      "detected": [],
+      "limits": "Per state regulations",
+      "units": "ppm"
+    },
+    "microbials": {
+      "status": "pass",
+      "method": "qPCR",
+      "totalYeastMold": 100,
+      "totalYeastMoldLimit": 10000,
+      "totalColiform": 0,
+      "totalColiformLimit": 1000,
+      "eColi": 0,
+      "eColiLimit": 100,
+      "salmonella": "negative",
+      "salmonellaLimit": "negative",
+      "staphylococcus": "negative",
+      "staphylococcusLimit": "negative",
+      "aspergillus": "negative",
+      "aspergillusLimit": "negative",
+      "units": "cfu/g"
+    },
+    "heavyMetals": {
+      "status": "pass",
+      "method": "ICP-MS",
+      "lead": 0.1,
+      "leadLimit": 0.5,
+      "cadmium": 0.05,
+      "cadmiumLimit": 0.2,
+      "mercury": 0.01,
+      "mercuryLimit": 0.1,
+      "arsenic": 0.02,
+      "arsenicLimit": 0.2,
+      "units": "ppm"
+    },
+    "residualSolvents": {
+      "status": "pass",
+      "method": "GC-MS",
+      "tested": [
+        "acetone",
+        "benzene",
+        "butane",
+        "chloroform",
+        "ethanol",
+        "heptane",
+        "hexane",
+        "isopropanol",
+        "methanol",
+        "pentane",
+        "propane",
+        "toluene",
+        "xylene"
+      ],
+      "detected": [
+        {
+          "compound": "ethanol",
+          "amount": 150,
+          "limit": 5000,
+          "units": "ppm"
+        }
+      ],
+      "units": "ppm"
+    },
+    "moisture": {
+      "status": "pass",
+      "method": "Loss on Drying",
+      "moistureContent": 8.2,
+      "moistureLimit": 15.0,
+      "waterActivity": 0.65,
+      "waterActivityLimit": 0.85,
+      "units": "percent"
+    },
+    "foreignMatter": {
+      "status": "pass",
+      "method": "Visual Inspection",
+      "foreignMatterPercent": 0.1,
+      "foreignMatterLimit": 2.0,
+      "units": "percent"
+    }
+  },
+  "certification": {
+    "labTechnician": "Dr. Jane Smith",
+    "labTechnicianId": "LT-12345",
+    "reviewedBy": "Dr. Bob Johnson",
+    "reviewedById": "RV-67890",
+    "certificationDate": "2024-01-02T16:00:00.000Z",
+    "certified": true,
+    "coa": "COA-2024-001",
+    "qrCode": "https://lab.example.com/verify/COA-2024-001"
+  },
+  "chain_of_custody": [
+    {
+      "timestamp": "2024-01-01T09:00:00.000Z",
+      "action": "sample_received",
+      "person": "Lab Technician A",
+      "notes": "Sample received in good condition"
+    },
+    {
+      "timestamp": "2024-01-01T14:30:00.000Z", 
+      "action": "testing_started",
+      "person": "Dr. Jane Smith",
+      "notes": "Initiated full panel testing"
+    },
+    {
+      "timestamp": "2024-01-02T15:30:00.000Z",
+      "action": "testing_completed",
+      "person": "Dr. Jane Smith", 
+      "notes": "All tests completed successfully"
+    },
+    {
+      "timestamp": "2024-01-02T16:00:00.000Z",
+      "action": "results_certified",
+      "person": "Dr. Bob Johnson",
+      "notes": "Results reviewed and certified"
+    }
+  ]
+}

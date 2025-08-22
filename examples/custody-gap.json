@@ -1,0 +1,16 @@
+{
+  "requestingLicense": "WA-RETAIL-123",
+  "targetLicense": "WA-PRODUCER-456",
+  "urgency": "HIGH",
+  "items": [
+    {
+      "type": "INVENTORY",
+      "identifier": "INV-2025-001234"
+    },
+    {
+      "type": "PLANT",
+      "identifier": "PLANT-2025-005678"
+    }
+  ],
+  "timestamp": "2025-08-15T10:30:00Z"
+}

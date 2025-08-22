@@ -1,0 +1,44 @@
+{
+  "name": "wcia-data-exchange",
+  "version": "1.0.0",
+  "description": "Open-source Node.js HTTP API server for cannabis industry data interoperability",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "setup": "node setup-wizard.js",
+    "dev": "node server.js",
+    "test-connectivity": "bash tools/test-connectivity.sh",
+    "generate-key": "node tools/generate-api-key.js",
+    "validate": "node tools/validate-json.js",
+    "submit": "node tools/submit-data.js",
+    "docker:build": "docker build -t wcia-data-exchange .",
+    "docker:run": "docker run -p 3000:3000 -v ./data:/app/data wcia-data-exchange",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "cannabis",
+    "api",
+    "data-exchange",
+    "interoperability",
+    "tracking",
+    "manifest",
+    "lab-results"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "helmet": "^7.1.0",
+    "express-rate-limit": "^7.1.5",
+    "uuid": "^9.0.1"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cultivera/wcia-data-exchange.git"
+  }
+}

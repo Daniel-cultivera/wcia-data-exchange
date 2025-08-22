@@ -1,0 +1,76 @@
+{
+  "document_name": "Transfer Manifest",
+  "document_schema_version": "2.1.0",
+  "document_origin": "Producer System",
+  "from_license_number": "LICENSE-123",
+  "from_license_name": "Blue Dream Farms LLC",
+  "to_license_number": "LICENSE-456",
+  "to_license_name": "Green Retail Store",
+  "to_license_type": "retailer",
+  "transporter_name": "Cannabis Transport Co",
+  "transporter_license": "TRANSPORT-789",
+  "manifest_type": "delivery",
+  "created_at": "2024-01-01T09:00:00.000Z",
+  "updated_at": "2024-01-01T09:30:00.000Z",
+  "transferred_at": "2024-01-01T10:00:00.000Z",
+  "integrator_data": "MANIFEST-2024-001",
+  "transfer_id": "TXN-2024-001",
+  "est_departed_at": "2024-01-01T10:00:00.000Z",
+  "est_arrival_at": "2024-01-01T12:00:00.000Z",
+  "route": "Highway 99 to I-5 South",
+  "inventory_transfer_items": [
+    {
+      "created_at": "2024-01-01T09:00:00.000Z",
+      "updated_at": "2024-01-01T09:30:00.000Z",
+      "external_id": "EXT-BD-001",
+      "is_sample": false,
+      "sample_type": null,
+      "product_name": "Blue Dream Flower",
+      "qty": 8,
+      "unit_weight": 3.5,
+      "serving_weight": 1.0,
+      "line_price": "280.00",
+      "uom": "g",
+      "unit_weight_uom": "g",
+      "inventory_id": "INV-BD-2024-001",
+      "sample_source_id": "SOURCE-BD-001",
+      "is_medical": false,
+      "is_for_extraction": false,
+      "lab_result_passed": "pass",
+      "lab_result_link": "https://lab.example.com/results/LAB-2024-001",
+      "lab_result_data": {
+        "lab_result_id": "LAB-2024-001",
+        "lab_result_status": "pass",
+        "lab_result_detail": "https://lab.example.com/results/LAB-2024-001/detail",
+        "coa": "https://lab.example.com/coa/COA-2024-001",
+        "lab_result_list": [
+          {
+            "coa": "https://lab.example.com/coa/COA-2024-001",
+            "lab_result_id": "LAB-2024-001",
+            "lab_result_status": "pass",
+            "lab_result_link": "https://lab.example.com/results/LAB-2024-001",
+            "coa_release_date": "2024-01-01",
+            "coa_amended_date": null,
+            "coa_expire_date": "2025-01-01"
+          }
+        ],
+        "potency": [
+          {
+            "type": "thc",
+            "value": 18.5,
+            "unit": "g"
+          },
+          {
+            "type": "cbd",
+            "value": 0.8,
+            "unit": "g"
+          }
+        ]
+      },
+      "inventory_category": "flower",
+      "inventory_type": "usable_marijuana",
+      "strain_name": "Blue Dream",
+      "product_sku": "BD-3.5G-001"
+    }
+  ]
+}
